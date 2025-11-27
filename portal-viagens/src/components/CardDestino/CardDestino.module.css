@@ -1,0 +1,31 @@
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+.card h3 {
+  margin: 10px 0;
+}
+.button {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 16px;
+  background: #0070f3;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.button:hover {
+  background: #0059c9;
+  transform: scale(1.04);
+}
